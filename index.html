@@ -93,7 +93,7 @@ body:after{content:"";position:fixed;inset:-20%;z-index:0;pointer-events:none;
  <i class="fa-solid fa-volume-high" aria-hidden="true"></i>
 </button>
 <audio id="bgMusic" loop preload="none">
- <source src="music.mp4" type="audio/mp4">
+ <source src="music.mp3" type="audio/mp3">
 </audio>
 
 <div class="container" id="page">
@@ -150,7 +150,7 @@ async function toggleBackgroundMusic(){
    musicToggle.title = 'Tắt nhạc nền';
   }catch(error){
    musicToggle.innerHTML = '<i class="fa-solid fa-volume-high" aria-hidden="true"></i>';
-   musicToggle.title = 'Không phát được. Kiểm tra file music.mp4 trong repo rồi nhấn lại.';
+   musicToggle.title = 'Không phát được. Kiểm tra file music.mp3 trong repo rồi nhấn lại.';
   }
  }else{
   bgMusic.pause();
