@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+https://t.me/<!DOCTYPE html>
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
@@ -249,32 +249,119 @@ body{background:#070910;color:#fff;min-height:100vh;overflow-x:hidden}
 @keyframes vipGlow{0%{box-shadow:0 0 5px rgba(129,140,248,.3);border-color:#6366f1}100%{box-shadow:0 0 15px rgba(168,85,247,.7);border-color:#c084fc}}
 @keyframes vipGlowss{0%{box-shadow:0 0 5px rgba(238,32,32,.3);border-color:#ee2323}100%{box-shadow:0 0 15px rgba(240,33,33,.87);border-color:#ec0a0a}}
 @keyframes bounceIcon{to{transform:translateY(-2px)}}
-.section-heading{align-self:flex-start;font-size:22px;font-weight:bold;margin:25px 0 15px;width:100%}
-.searchable-section{width:100%;display:flex;flex-direction:column;align-items:flex-start}
-.mod-card,.link-card{width:100%;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);padding:14px 16px;border-radius:16px;color:#fff;display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;text-decoration:none;transition:.25s;cursor:pointer;position:relative;overflow:hidden;box-shadow:inset 0 1px rgba(255,255,255,.035),0 10px 30px rgba(0,0,0,.12);backdrop-filter:blur(14px)}
-.mod-card:before,.link-card:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(120deg,rgba(255,255,255,.045),transparent 32%);opacity:.7}
-.mod-card:hover,.link-card:hover{transform:translateY(-2px);background:rgba(255,255,255,.075);border-color:rgba(168,85,247,.28);box-shadow:0 15px 38px rgba(0,0,0,.24),0 0 24px rgba(124,58,237,.07)}
-.mod-left,.link-left{display:flex;align-items:center;gap:12px;min-width:0}
-.mod-thumb{width:50px;height:50px;border-radius:10px;object-fit:cover;flex-shrink:0}
-.mod-details{min-width:0}.mod-details h4{font-size:14px;font-weight:600;margin-bottom:4px;line-height:1.3}.mod-details p{font-size:11px;color:#9ca3af;margin-bottom:6px;line-height:1.35}
-.tags-row{display:flex;gap:5px;flex-wrap:wrap}.mini-tag{background:rgba(255,255,255,.08);padding:2px 8px;border-radius:6px;font-size:10px;color:#d1d5db}
-.download-btn{width:40px;height:40px;background:rgba(59,130,246,.2);color:#3b82f6;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
-.link-card{padding:16px;border-radius:16px}.link-thumb{width:45px;height:45px;border-radius:12px;object-fit:cover;flex-shrink:0}
-.link-info h3{font-size:15px;font-weight:600;margin-bottom:3px}.link-info p{font-size:12px;color:#9ca3af}.link-action{color:#9ca3af;font-size:16px;flex-shrink:0}
-.accordion-header{cursor:pointer;user-select:none}.accordion-content{display:none;margin:10px 0 12px;width:100%}.accordion-content.active{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.tree-item{display:flex;align-items:center;justify-content:center;padding:12px 14px;color:#e2e8f0;text-decoration:none;font-size:14px;border-radius:10px;transition:.2s;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.05);text-align:center}
-.tree-item:hover{background:rgba(255,255,255,.08);color:#a855f7;border-color:rgba(168,85,247,.4);transform:translateY(-2px)}
+
+/* ===== THẺ NỔI BẬT (HACK MOD & LOCKET GOLD) ===== */
+.promo-card{
+ position:relative;
+ width:100%;
+ margin:58px 0 22px;
+ padding:56px 18px 28px;
+ border-radius:20px;
+ text-align:center;
+ background:
+  radial-gradient(circle at 50% 0%,rgba(86,214,245,.16),transparent 52%),
+  linear-gradient(135deg,rgba(20,42,68,.78) 0%,rgba(22,26,56,.88) 55%,rgba(30,22,64,.85) 100%);
+ box-shadow:0 20px 46px rgba(0,0,0,.52),0 0 32px rgba(76,120,235,.12);
+ backdrop-filter:blur(16px);
+ -webkit-backdrop-filter:blur(16px);
+}
+.promo-card::before,.promo-card::after{
+ content:"";
+ position:absolute;
+ pointer-events:none;
+ padding:1.5px;
+ background:linear-gradient(135deg,rgba(104,225,245,.68),rgba(116,134,218,.34) 50%,rgba(168,85,247,.72));
+ -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+ -webkit-mask-composite:xor;
+ mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+ mask-composite:exclude;
+}
+.promo-card::before{inset:0;border-radius:20px}
+.promo-card::after{inset:6px;border-radius:15px;opacity:.72}
+.promo-emblem{
+ position:absolute;
+ top:0;
+ left:50%;
+ transform:translate(-50%,-50%);
+ z-index:3;
+ width:88px;
+ height:88px;
+ padding:2.5px;
+ border-radius:50%;
+ background:linear-gradient(135deg,#66eaf8 0%,#7b8df5 52%,#a855f7 100%);
+ box-shadow:0 0 22px rgba(102,234,248,.42),0 0 28px rgba(168,85,247,.38),0 10px 24px rgba(0,0,0,.55);
+}
+.promo-emblem-inner{
+ width:100%;
+ height:100%;
+ border-radius:50%;
+ display:grid;
+ place-items:center;
+ background:radial-gradient(circle at 35% 25%,#1e385b 0%,#0f1933 65%,#191335 100%);
+ box-shadow:inset 0 0 14px rgba(102,234,248,.22);
+}
+.promo-emblem svg{width:64px;height:64px;display:block}
+.promo-title-main{
+ font-size:clamp(18px,5.1vw,24px);
+ font-weight:800;
+ line-height:1.3;
+ letter-spacing:-.2px;
+ color:#b9f6ff;
+ background:linear-gradient(180deg,#e0fdff 0%,#90edff 100%);
+ -webkit-background-clip:text;
+ background-clip:text;
+ -webkit-text-fill-color:transparent;
+ filter:drop-shadow(0 0 14px rgba(125,232,255,.32));
+}
+.promo-title-sub{
+ margin-top:7px;
+ font-size:clamp(17px,4.9vw,23px);
+ font-weight:800;
+ line-height:1.3;
+ letter-spacing:-.2px;
+ color:#fff;
+}
+.promo-gold{
+ background:linear-gradient(180deg,#ffe588 0%,#e0a83e 100%);
+ -webkit-background-clip:text;
+ background-clip:text;
+ -webkit-text-fill-color:transparent;
+ filter:drop-shadow(0 0 10px rgba(240,185,68,.26));
+}
+.promo-btn{
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ gap:9px;
+ margin-top:22px;
+ padding:12px 28px;
+ border-radius:999px;
+ color:#fff;
+ font-size:15px;
+ font-weight:750;
+ letter-spacing:.1px;
+ text-decoration:none;
+ background:linear-gradient(90deg,#44c8e8 0%,#6d82f5 52%,#a855f7 100%);
+ border:1.5px solid rgba(196,244,255,.72);
+ box-shadow:0 0 22px rgba(68,200,232,.46),0 0 28px rgba(168,85,247,.42),inset 0 1px 1px rgba(255,255,255,.45);
+ transition:transform .2s ease,filter .2s ease,box-shadow .2s ease;
+}
+.promo-btn:hover{
+ transform:translateY(-2px);
+ filter:brightness(1.08);
+ box-shadow:0 0 26px rgba(68,200,232,.62),0 0 34px rgba(168,85,247,.56),inset 0 1px 1px rgba(255,255,255,.55);
+}
+.promo-btn:active{transform:scale(.97)}
+.promo-btn i{font-size:13px;transition:transform .2s ease}
+.promo-btn:hover i{transform:translateX(2px)}
+
 #snowLayer{position:fixed;top:0;left:50%;width:min(100vw,480px);height:100dvh;transform:translateX(-50%);overflow:hidden;pointer-events:none;z-index:1;contain:strict}
 .snowflake{position:absolute;top:-30px;color:rgba(238,248,255,.9);font-size:var(--size);opacity:var(--opacity);text-shadow:0 0 3px rgba(255,255,255,.45);animation:snowFall var(--duration) linear infinite;line-height:1;will-change:transform;transform:translate3d(0,0,0)}
 @keyframes snowFall{from{transform:translate3d(0,0,0)}to{transform:translate3d(var(--drift),calc(100dvh + 60px),0)}}
-@media(max-width:600px){#site{padding:20px}.section-heading{font-size:22px}}
+@media(max-width:600px){#site{padding:20px}}
 @media(prefers-reduced-motion:reduce){.snowflake{animation:none;display:none}*{scroll-behavior:auto!important}}
 
-.social-btn.telegram-vip{background:linear-gradient(135deg,rgba(34,158,217,.22),rgba(0,136,204,.24));border:1.5px solid #229ed9;animation:telegramGlow 2s infinite alternate}
-.social-btn.telegram-vip i{color:#35baf5;animation:bounceIcon 1s infinite alternate}
-@keyframes telegramGlow{0%{box-shadow:0 0 5px rgba(34,158,217,.3);border-color:#229ed9}100%{box-shadow:0 0 17px rgba(34,158,217,.8);border-color:#55c8ff}}
-
-.music-toggle{position:absolute;right:max(20px,calc((100vw - 480px)/2));top:20px;z-index:20;width:40px;height:40px;padding:0;border-radius:50%;border:1px solid rgba(34,158,217,.7);background:rgba(4,25,43,.92);color:#55c8ff;display:flex;align-items:center;justify-content:center;font-size:17px;box-shadow:0 0 14px rgba(34,158,217,.22);backdrop-filter:blur(12px);cursor:pointer;position:absolute}
+.music-toggle{position:absolute;right:max(20px,calc((100vw - 480px)/2));top:20px;z-index:20;width:40px;height:40px;padding:0;border-radius:50%;border:1px solid rgba(34,158,217,.7);background:rgba(4,25,43,.92);color:#55c8ff;display:flex;align-items:center;justify-content:center;font-size:17px;box-shadow:0 0 14px rgba(34,158,217,.22);backdrop-filter:blur(12px);cursor:pointer}
 .music-toggle.playing{background:rgba(0,136,204,.22);box-shadow:0 0 20px rgba(34,158,217,.55)}
 .music-toggle i{font-size:17px}
 .music-toggle:before{content:"";position:absolute;inset:-1px;border-radius:50%;border:2px solid rgba(85,200,255,.7);opacity:0;pointer-events:none}
@@ -396,17 +483,69 @@ body{background:#070910;color:#fff;min-height:100vh;overflow-x:hidden}
   <a href="https://youtube.com/@chill_modd" class="social-btn youtube-vip" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i> Youtube</a>
   <a href="https://www.tiktok.com/@chill_ioss" class="social-btn tiktok-vip" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i> TikTok</a>
  </div>
- <div class="section-tag"><i class="fa-regular fa-bell"></i>VÀO NHÓM NHẬN THÔNG BÁO MỚI</div>
- <div class="social-row"><a href="https://t.me/share_ioss" class="social-btn telegram-vip" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i> Kênh Telegram</a></div>
 
- <!-- Danh mục và thanh tìm kiếm đã được bỏ theo yêu cầu -->
- <div class="searchable-section">
-  <h2 class="section-heading">TẢI FILE Ở ĐÂY</h2>
-  <a href="https://t.me/share_ioss" class="mod-card" target="_blank" rel="noopener noreferrer"><div class="mod-left"><img src="ANH2.png" class="mod-thumb" alt=""><div class="mod-details"><h4>Mod Hack Liên Quân Free</h4><p>LINK TRUY CẬP</p><div class="tags-row"><span class="mini-tag"><i class="fa-brands fa-apple"></i> iOS Miễn Phí</span></div></div></div><div class="download-btn"><i class="fa-solid fa-cloud-arrow-down"></i></div></a>
-  <a href="https://oklink.cfd/DsJSsF" class="mod-card" target="_blank" rel="noopener"><div class="mod-left"><img src="ANH1.PNG" class="mod-thumb" alt=""><div class="mod-details"><h4>Locket Gold 3.0 iPA</h4><p>CÀI TRỰC TIẾP</p><div class="tags-row"><span class="mini-tag"><i class="fa-brands fa-apple"></i> iOS Miễn Phí</span></div></div></div><div class="download-btn"><i class="fa-solid fa-cloud-arrow-down"></i></div></a>
-  <a href="https://oklink.cfd/LH8" class="mod-card" target="_blank" rel="noopener"><div class="mod-left"><img src="ANH1.PNG" class="mod-thumb" alt=""><div class="mod-details"><h4>Locket Gold DNS</h4><p>CÀI ĐẶT QUA DNS</p><div class="tags-row"><span class="mini-tag"><i class="fa-brands fa-apple"></i> iOS Miễn Phí</span></div></div></div><div class="download-btn"><i class="fa-solid fa-cloud-arrow-down"></i></div></a>
-  <a href="https://oklink.cfd/o6Nu" class="mod-card" target="_blank" rel="noopener"><div class="mod-left"><img src="ANH1.PNG" class="mod-thumb" alt=""><div class="mod-details"><h4>Locket Gold Shadowroket</h4><p>CÀI QUA SHADOWROKET</p><div class="tags-row"><span class="mini-tag"><i class="fa-brands fa-apple"></i> iOS Miễn Phí</span></div></div></div><div class="download-btn"><i class="fa-solid fa-cloud-arrow-down"></i></div></a>
- </div>
+ <!-- ===== BỐ CỤC THẺ NỔI BẬT ===== -->
+ <section class="promo-card" aria-label="Hack Mod Liên Quân và Locket Gold iOS Free">
+  <div class="promo-emblem" aria-hidden="true">
+   <div class="promo-emblem-inner">
+    <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+     <defs>
+      <linearGradient id="shieldGold" x1="16" y1="10" x2="50" y2="54" gradientUnits="userSpaceOnUse">
+       <stop offset="0%" stop-color="#fff0a6"/>
+       <stop offset="50%" stop-color="#f2b84b"/>
+       <stop offset="100%" stop-color="#b8741e"/>
+      </linearGradient>
+      <linearGradient id="shieldBg" x1="18" y1="14" x2="46" y2="50" gradientUnits="userSpaceOnUse">
+       <stop offset="0%" stop-color="#1d446e" stop-opacity=".9"/>
+       <stop offset="100%" stop-color="#181c4a" stop-opacity=".95"/>
+      </linearGradient>
+      <linearGradient id="appleGlow" x1="0" y1="0" x2="384" y2="512" gradientUnits="userSpaceOnUse">
+       <stop offset="0%" stop-color="#e8fdff"/>
+       <stop offset="55%" stop-color="#7fe2ff"/>
+       <stop offset="100%" stop-color="#b794ff"/>
+      </linearGradient>
+      <linearGradient id="swooshCyan" x1="12" y1="42" x2="34" y2="48" gradientUnits="userSpaceOnUse">
+       <stop offset="0%" stop-color="#48e5ff"/>
+       <stop offset="100%" stop-color="#7c8cff"/>
+      </linearGradient>
+     </defs>
+
+     <!-- Vòng sáng vàng phía trên bên phải -->
+     <path d="M39 14.5C49.5 11.2 54.5 19.5 46.5 34.5" stroke="url(#shieldGold)" stroke-width="2.4" stroke-linecap="round"/>
+
+     <!-- Khiên chính -->
+     <path d="M32 10L48 16.5V30.5C48 42.2 41.2 49.8 32 54C22.8 49.8 16 42.2 16 30.5V16.5L32 10Z" fill="url(#shieldBg)" stroke="url(#shieldGold)" stroke-width="2.6" stroke-linejoin="round"/>
+     <path d="M32 13.8L44.6 18.9V30.2C44.6 39.6 39.1 46 32 49.6C24.9 46 19.4 39.6 19.4 30.2V18.9L32 13.8Z" stroke="rgba(130,226,255,.35)" stroke-width="1"/>
+
+     <!-- Logo Apple ở giữa -->
+     <g transform="translate(23.6, 20.5) scale(0.044)">
+      <path fill="url(#appleGlow)" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/>
+     </g>
+
+     <!-- Vòng sáng xanh cyan phía dưới bên trái -->
+     <path d="M15.5 39C10.8 46.5 17.5 52.8 30.5 45.2" stroke="url(#swooshCyan)" stroke-width="2.4" stroke-linecap="round"/>
+
+     <!-- Khiên nhỏ góc dưới phải -->
+     <path d="M45 36.5L51.8 39.2V45.4C51.8 50.4 48.9 53.7 45 55.6C41.1 53.7 38.2 50.4 38.2 45.4V39.2L45 36.5Z" fill="#2c1d10" stroke="url(#shieldGold)" stroke-width="2" stroke-linejoin="round"/>
+     <path d="M45 39.5L49.2 41.2V45.1C49.2 48.3 47.4 50.6 45 52C42.6 50.6 40.8 48.3 40.8 45.1V41.2L45 39.5Z" fill="url(#shieldGold)" fill-opacity=".42"/>
+
+     <!-- Ngôi sao lấp lánh -->
+     <path d="M10.5 29L11.5 31.5L14 32.5L11.5 33.5L10.5 36L9.5 33.5L7 32.5L9.5 31.5Z" fill="#8df0ff"/>
+     <path d="M53.5 28L54.2 29.8L56 30.5L54.2 31.2L53.5 33L52.8 31.2L51 30.5L52.8 29.8Z" fill="#ffe48f"/>
+     <path d="M22.5 10.5L23.1 12L24.6 12.6L23.1 13.2L22.5 14.7L21.9 13.2L20.4 12.6L21.9 12Z" fill="#9bf2ff"/>
+    </svg>
+   </div>
+  </div>
+
+  <h2 class="promo-title-main">Hack Mod Liên Quân iOS Free</h2>
+  <p class="promo-title-sub"><span class="promo-gold">Locket Gold</span> iOS Free</p>
+
+  <!-- Thay dấu # bằng link bạn muốn chuyển tới -->
+  <a href="#" class="promo-btn" target="_blank" rel="noopener noreferrer">
+   <span>Xem Ngay</span>
+   <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+  </a>
+ </section>
 </div>
 
 </div>
